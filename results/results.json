@@ -6,8 +6,194 @@
     "zero_method": "wilcox",
     "wilcoxon_method": "auto (normal approximation at these sample sizes)",
     "ci_level": 0.95,
+    "horizons_months": [
+      12,
+      24,
+      36
+    ],
+    "inactivity_months": 5,
+    "collection_end": "2026-02",
+    "python_version": "3.12.13",
+    "pandas_version": "3.1.1",
     "scipy_version": "1.18.1",
-    "numpy_version": "2.5.5"
+    "numpy_version": "2.5.5",
+    "matplotlib_version": "3.11.2"
+  },
+  "dependence": {
+    "primary": {
+      "pairs": 1936,
+      "event_people": 1502,
+      "event_people_in_2plus_pairs": 268,
+      "max_pairs_per_event_person": 7,
+      "organic_people": 1888,
+      "repos": 330,
+      "median_pairs_per_repo": 4.0,
+      "max_pairs_per_repo": 45
+    },
+    "sensitivity": {
+      "pairs": 2001,
+      "event_people": 1546,
+      "event_people_in_2plus_pairs": 277,
+      "max_pairs_per_event_person": 7,
+      "organic_people": 1951,
+      "repos": 330,
+      "median_pairs_per_repo": 4.0,
+      "max_pairs_per_repo": 45
+    }
+  },
+  "construct": {
+    "event": {
+      "n": 1936,
+      "duration_1_count": 547,
+      "duration_1_share": 0.2825413223140496,
+      "with_monthly_series": 1668,
+      "with_inactive_month_share": 0.799853907962016,
+      "median_share_of_active_months": 0.56,
+      "active_in_last_5_months_share": 0.13729016786570744,
+      "last_month_after_collection_end": 0
+    },
+    "organic": {
+      "n": 1936,
+      "duration_1_count": 511,
+      "duration_1_share": 0.26394628099173556,
+      "with_monthly_series": 1729,
+      "with_inactive_month_share": 0.7613636363636364,
+      "median_share_of_active_months": 0.5,
+      "active_in_last_5_months_share": 0.13707345286292655,
+      "last_month_after_collection_end": 0
+    },
+    "entry_gap": {
+      "pairs_with_both_dates": 1505,
+      "median": -1.0,
+      "q1": -28.0,
+      "q3": 26.0,
+      "event_entered_later": 689,
+      "event_entered_earlier": 759,
+      "same_month": 57,
+      "spearman_rho_with_D": -0.36862143839413986,
+      "spearman_p": 1.2015140372840228e-49
+    },
+    "data_quality": {
+      "primary_pairs_outside_commit_rule": 149,
+      "outside_commit_rule_by_event": {
+        "lfx": 125,
+        "gsoc": 23,
+        "24pr": 1
+      },
+      "possible_residual_self_matches": 2,
+      "both_duration_1_among_D_0": 188
+    }
+  },
+  "original_retention": {
+    "event": {
+      "n": 1288,
+      "left": 1132,
+      "censored": 156,
+      "km_median_months": 8.18
+    },
+    "organic": {
+      "n": 2000,
+      "left": 1745,
+      "censored": 255,
+      "km_median_months": 4.76
+    },
+    "event_contributors_in_package": 2001
+  },
+  "descriptive": {
+    "primary": {
+      "event": {
+        "n_valid": 1936,
+        "n_missing": 0,
+        "mean": 21.105371900826448,
+        "median": 8.0,
+        "sd": 30.06405310262117,
+        "q1": 1.0,
+        "q3": 28.0,
+        "iqr": 27.0,
+        "min": 1.0,
+        "max": 188.0
+      },
+      "organic": {
+        "n_valid": 1936,
+        "n_missing": 0,
+        "mean": 21.166838842975206,
+        "median": 6.0,
+        "sd": 31.928206860226513,
+        "q1": 1.0,
+        "q3": 27.0,
+        "iqr": 26.0,
+        "min": 1.0,
+        "max": 272.0
+      },
+      "D": {
+        "n_valid": 1936,
+        "n_missing": 0,
+        "mean": -0.061466942148760334,
+        "median": 0.0,
+        "sd": 37.37379925864192,
+        "q1": -11.0,
+        "q3": 12.0,
+        "iqr": 23.0,
+        "min": -214.0,
+        "max": 166.0
+      },
+      "D_signs": {
+        "D > 0": 884,
+        "D < 0": 824,
+        "D = 0": 228,
+        "D > 0 %": 45.66115702479338,
+        "D < 0 %": 42.561983471074385,
+        "D = 0 %": 11.776859504132231,
+        "n": 1936
+      }
+    },
+    "sensitivity": {
+      "event": {
+        "n_valid": 2001,
+        "n_missing": 0,
+        "mean": 21.070964517741128,
+        "median": 8.0,
+        "sd": 29.797029407631232,
+        "q1": 1.0,
+        "q3": 28.0,
+        "iqr": 27.0,
+        "min": 1.0,
+        "max": 188.0
+      },
+      "organic": {
+        "n_valid": 2001,
+        "n_missing": 0,
+        "mean": 21.339330334832585,
+        "median": 7.0,
+        "sd": 31.90541172514977,
+        "q1": 1.0,
+        "q3": 27.0,
+        "iqr": 26.0,
+        "min": 1.0,
+        "max": 272.0
+      },
+      "D": {
+        "n_valid": 2001,
+        "n_missing": 0,
+        "mean": -0.2683658170914543,
+        "median": 0.0,
+        "sd": 36.98554371343094,
+        "q1": -10.0,
+        "q3": 11.0,
+        "iqr": 21.0,
+        "min": -214.0,
+        "max": 166.0
+      },
+      "D_signs": {
+        "D > 0": 886,
+        "D < 0": 840,
+        "D = 0": 275,
+        "D > 0 %": 44.27786106946527,
+        "D < 0 %": 41.97901049475262,
+        "D = 0 %": 13.74312843578211,
+        "n": 2001
+      }
+    }
   },
   "primary": {
     "normality": {
@@ -15,6 +201,14 @@
       "p": 3.5478907044762787e-34,
       "normality_rejected": true,
       "main_test": "Wilcoxon signed-rank"
+    },
+    "symmetry": {
+      "skewness": -0.16308513580623407,
+      "excess_kurtosis": 4.2609509365191895,
+      "median_|D|_when_D>0": 14.0,
+      "median_|D|_when_D<0": 15.0,
+      "mann_whitney_p_|D|_by_sign": 0.586453101676685,
+      "share_|D|<=2": 0.23243801652892562
     },
     "d_summary": {
       "n": 1936,
@@ -43,6 +237,21 @@
       "n_resamples": 10000,
       "seed": 2026
     }
+  },
+  "histogram": {
+    "fd_width_months": 3.690818714204521,
+    "bin_width_months": 3,
+    "n_bins": 127,
+    "central_bin_values": [
+      -1,
+      1
+    ],
+    "central_bin_count": 348,
+    "zero_count": 228,
+    "zoom_limit_months": 24,
+    "pairs_in_zoom": 1322,
+    "pairs_in_zoom_share": 0.6828512396694215,
+    "max_count_full": 348
   },
   "sensitivity": {
     "normality": {
@@ -77,6 +286,85 @@
       "ci_method": "percentile bootstrap, resampling pairs",
       "n_resamples": 10000,
       "seed": 2026
+    }
+  },
+  "post_hoc_sensitivity": {
+    "S1_mean": {
+      "statistic_name": "t",
+      "statistic": -0.07236474504047337,
+      "df": 1935,
+      "p": 0.9423191193451783,
+      "mean_D": -0.061466942148760334,
+      "mean_ci_95_low": -1.727311220058113,
+      "mean_ci_95_high": 1.6043773357605924,
+      "bootstrap_mean_ci_95": [
+        -1.7701962809917355,
+        1.6169808884297485
+      ],
+      "cohens_dz": -0.0016446532963743947
+    },
+    "S2_pratt": {
+      "statistic_name": "T",
+      "statistic": 897518.0,
+      "n_nonzero": 1708,
+      "zero_method": "pratt",
+      "p": 0.2730769795436282
+    },
+    "S3_sign_test": {
+      "positive": 884,
+      "nonzero": 1708,
+      "share_positive": 0.5175644028103045,
+      "p": 0.15338474950700656
+    },
+    "S4_cluster_bootstrap": {
+      "r": 0.027539832516379054,
+      "pairs_ci_95": [
+        -0.02814411798772468,
+        0.08256335130153285
+      ],
+      "by_repo_ci_95": [
+        -0.04154864129603864,
+        0.09729682877241318
+      ],
+      "by_event_person_ci_95": [
+        -0.027817816844091525,
+        0.0838790982284663
+      ],
+      "clusters_repo": 330,
+      "clusters_event_person": 1502
+    },
+    "S5_within_commit_rule": {
+      "statistic_name": "T",
+      "statistic": 615691.0,
+      "n_nonzero": 1571,
+      "zero_method": "wilcox",
+      "p": 0.9241489239716667,
+      "n": 1787,
+      "r": -0.002772905217499753,
+      "r_ci_95": [
+        -0.05944970262166217,
+        0.05411623881118849
+      ]
+    }
+  },
+  "duration_shape": {
+    "event": {
+      "share_1": 0.2825413223140496,
+      "share_2_to_6": 0.18130165289256198,
+      "share_le_3": 0.36208677685950413,
+      "share_ge_12": 0.43388429752066116,
+      "share_ge_24": 0.29235537190082644,
+      "share_ge_60": 0.10588842975206611,
+      "p90": 61.0
+    },
+    "organic": {
+      "share_1": 0.26394628099173556,
+      "share_2_to_6": 0.23760330578512398,
+      "share_le_3": 0.40702479338842973,
+      "share_ge_12": 0.4075413223140496,
+      "share_ge_24": 0.2799586776859504,
+      "share_ge_60": 0.11053719008264463,
+      "p90": 63.0
     }
   },
   "exploratory_mentorship": {
@@ -148,5 +436,445 @@
       "n_resamples": 10000,
       "seed": 2026
     }
-  }
+  },
+  "exploratory": {
+    "E1_mentorship": {
+      "n": 884,
+      "median_D": 0.0,
+      "q1_D": -5.0,
+      "q3_D": 9.0,
+      "mean_D": -0.06447963800904978,
+      "D > 0 %": 49.095022624434385,
+      "D = 0 %": 12.330316742081449,
+      "D < 0 %": 38.574660633484164,
+      "T": 133014.0,
+      "p": 0.00540878672045923,
+      "r": 0.11530428999002328,
+      "r_ci_95_low": 0.032894991040918906,
+      "r_ci_95_high": 0.19701769732423385
+    },
+    "E1_no_mentorship": {
+      "n": 1052,
+      "median_D": 0.0,
+      "q1_D": -18.0,
+      "q3_D": 18.25,
+      "mean_D": -0.058935361216730035,
+      "D > 0 %": 42.77566539923954,
+      "D = 0 %": 11.311787072243346,
+      "D < 0 %": 45.91254752851711,
+      "T": 214669.5,
+      "p": 0.6987669382484811,
+      "r": -0.014624372577235829,
+      "r_ci_95_low": -0.08709690043217073,
+      "r_ci_95_high": 0.0599342029758797
+    },
+    "E2_mentorship_difference": {
+      "difference_in_r": 0.1299286625672591,
+      "p": 0.020097990200979902,
+      "n_permutations": 10000,
+      "mann_whitney_D_p": 0.06584048734840726
+    },
+    "E3_gsoc": {
+      "n": 726,
+      "median_D": 0.0,
+      "q1_D": -6.0,
+      "q3_D": 7.0,
+      "mean_D": -2.4338842975206614,
+      "D > 0 %": 46.005509641873275,
+      "D = 0 %": 13.774104683195592,
+      "D < 0 %": 40.22038567493113,
+      "T": 95556.0,
+      "p": 0.5701762217928792,
+      "r": 0.026185853830044178,
+      "r_ci_95_low": -0.06287452209643037,
+      "r_ci_95_high": 0.11641389727590135
+    },
+    "E3_lfx": {
+      "n": 158,
+      "median_D": 4.0,
+      "q1_D": -2.0,
+      "q3_D": 20.75,
+      "mean_D": 10.822784810126583,
+      "D > 0 %": 63.29113924050633,
+      "D = 0 %": 5.69620253164557,
+      "D < 0 %": 31.0126582278481,
+      "T": 2929.0,
+      "p": 4.654202058515716e-07,
+      "r": 0.47579418344519014,
+      "r_ci_95_low": 0.309753737203135,
+      "r_ci_95_high": 0.6290844204267022
+    },
+    "E3_hacktoberfest": {
+      "n": 485,
+      "median_D": 2.0,
+      "q1_D": -13.0,
+      "q3_D": 24.0,
+      "mean_D": 5.484536082474227,
+      "D > 0 %": 53.81443298969072,
+      "D = 0 %": 5.360824742268041,
+      "D < 0 %": 40.824742268041234,
+      "T": 43999.5,
+      "p": 0.0020014571535860687,
+      "r": 0.1664393293549304,
+      "r_ci_95_low": 0.06030512714411228,
+      "r_ci_95_high": 0.27194653415001424
+    },
+    "E3_24pr": {
+      "n": 567,
+      "median_D": -1.0,
+      "q1_D": -23.0,
+      "q3_D": 7.0,
+      "mean_D": -4.800705467372134,
+      "D > 0 %": 33.33333333333333,
+      "D = 0 %": 16.402116402116402,
+      "D < 0 %": 50.264550264550266,
+      "T": 46153.0,
+      "p": 0.0006816867908712244,
+      "r": -0.1800488563180102,
+      "r_ci_95_low": -0.28184803513864076,
+      "r_ci_95_high": -0.07763308359909084
+    },
+    "E3_kruskal_wallis": {
+      "H": 49.91836735438579,
+      "p": 8.315475159379229e-11
+    },
+    "E4_horizon_12": {
+      "n": 1361,
+      "median_D": 0.0,
+      "q1_D": -2.0,
+      "q3_D": 3.0,
+      "mean_D": 0.4518736223365173,
+      "D > 0 %": 33.504775900073476,
+      "D = 0 %": 37.913299044819986,
+      "D < 0 %": 28.581925055106538,
+      "T": 159821.5,
+      "p": 0.007637160792404985,
+      "r": 0.10573111195042455,
+      "r_ci_95_low": 0.027908806468162076,
+      "r_ci_95_high": 0.1829970051245516,
+      "uncapped_p_same_pairs": 0.2669138764089667,
+      "uncapped_r_same_pairs": 0.036319918518375266,
+      "event_reached_H_%": 51.06539309331374,
+      "organic_reached_H_%": 47.90595150624541
+    },
+    "E4_horizon_24": {
+      "n": 1168,
+      "median_D": 0.0,
+      "q1_D": -4.0,
+      "q3_D": 6.0,
+      "mean_D": 0.5342465753424658,
+      "D > 0 %": 38.6986301369863,
+      "D = 0 %": 28.852739726027398,
+      "D < 0 %": 32.4486301369863,
+      "T": 160930.0,
+      "p": 0.08492826817257013,
+      "r": 0.0689507544200685,
+      "r_ci_95_low": -0.010401363849482858,
+      "r_ci_95_high": 0.1480756952876824,
+      "uncapped_p_same_pairs": 0.5786641140401035,
+      "uncapped_r_same_pairs": 0.01967037113807527,
+      "event_reached_H_%": 37.071917808219176,
+      "organic_reached_H_%": 35.87328767123288
+    },
+    "E4_horizon_36": {
+      "n": 967,
+      "median_D": 0.0,
+      "q1_D": -6.0,
+      "q3_D": 7.0,
+      "mean_D": 0.28024819027921405,
+      "D > 0 %": 40.12409513960703,
+      "D = 0 %": 24.612202688728026,
+      "D < 0 %": 35.263702171664946,
+      "T": 128671.5,
+      "p": 0.44207187576597506,
+      "r": 0.032854163143356443,
+      "r_ci_95_low": -0.05139050306824289,
+      "r_ci_95_high": 0.11805258776890241,
+      "uncapped_p_same_pairs": 0.8527514258651423,
+      "uncapped_r_same_pairs": -0.0072468126838836225,
+      "event_reached_H_%": 28.74870734229576,
+      "organic_reached_H_%": 29.472595656670116
+    }
+  },
+  "exploratory_holm": {
+    "n_tests": 11,
+    "tests": [
+      {
+        "test": "E1 mentorship: Wilcoxon",
+        "p": 0.00540878672045923,
+        "p_holm": 0.03786150704321461,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E1 no mentorship: Wilcoxon",
+        "p": 0.6987669382484811,
+        "p_holm": 1.0,
+        "reject_at_0.05": false
+      },
+      {
+        "test": "E2 difference in r between mentorship groups (permutation)",
+        "p": 0.020097990200979902,
+        "p_holm": 0.10048995100489952,
+        "reject_at_0.05": false
+      },
+      {
+        "test": "E3 Kruskal–Wallis between programs",
+        "p": 8.315475159379229e-11,
+        "p_holm": 9.147022675317152e-10,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E3 GSoC: Wilcoxon",
+        "p": 0.5701762217928792,
+        "p_holm": 1.0,
+        "reject_at_0.05": false
+      },
+      {
+        "test": "E3 LFX: Wilcoxon",
+        "p": 4.654202058515716e-07,
+        "p_holm": 4.654202058515716e-06,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E3 Hacktoberfest: Wilcoxon",
+        "p": 0.0020014571535860687,
+        "p_holm": 0.01601165722868855,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E3 24 Pull Requests: Wilcoxon",
+        "p": 0.0006816867908712244,
+        "p_holm": 0.00613518111784102,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E4 horizon 12 months: Wilcoxon",
+        "p": 0.007637160792404985,
+        "p_holm": 0.04582296475442991,
+        "reject_at_0.05": true
+      },
+      {
+        "test": "E4 horizon 24 months: Wilcoxon",
+        "p": 0.08492826817257013,
+        "p_holm": 0.3397130726902805,
+        "reject_at_0.05": false
+      },
+      {
+        "test": "E4 horizon 36 months: Wilcoxon",
+        "p": 0.44207187576597506,
+        "p_holm": 1.0,
+        "reject_at_0.05": false
+      }
+    ]
+  },
+  "within_program": [
+    {
+      "program": "GSoC",
+      "group": "Event",
+      "n": 726,
+      "Q1": 1.0,
+      "median": 5.0,
+      "Q3": 13.0,
+      "P90": 25.0,
+      "max": 128,
+      "% duration 1": 33.057851239669425
+    },
+    {
+      "program": "GSoC",
+      "group": "Organic",
+      "n": 726,
+      "Q1": 1.0,
+      "median": 3.0,
+      "Q3": 13.0,
+      "P90": 31.5,
+      "max": 220,
+      "% duration 1": 30.991735537190085
+    },
+    {
+      "program": "LFX",
+      "group": "Event",
+      "n": 158,
+      "Q1": 4.0,
+      "median": 8.5,
+      "Q3": 30.5,
+      "P90": 52.60000000000002,
+      "max": 112,
+      "% duration 1": 11.39240506329114
+    },
+    {
+      "program": "LFX",
+      "group": "Organic",
+      "n": 158,
+      "Q1": 1.0,
+      "median": 4.0,
+      "Q3": 10.0,
+      "P90": 27.600000000000023,
+      "max": 73,
+      "% duration 1": 25.949367088607595
+    },
+    {
+      "program": "Hacktoberfest",
+      "group": "Event",
+      "n": 485,
+      "Q1": 6.0,
+      "median": 23.0,
+      "Q3": 48.0,
+      "P90": 78.60000000000002,
+      "max": 188,
+      "% duration 1": 11.54639175257732
+    },
+    {
+      "program": "Hacktoberfest",
+      "group": "Organic",
+      "n": 485,
+      "Q1": 2.0,
+      "median": 14.0,
+      "Q3": 42.0,
+      "P90": 71.60000000000002,
+      "max": 178,
+      "% duration 1": 20.20618556701031
+    },
+    {
+      "program": "24 Pull Requests",
+      "group": "Event",
+      "n": 567,
+      "Q1": 1.0,
+      "median": 5.0,
+      "Q3": 37.0,
+      "P90": 82.0,
+      "max": 171,
+      "% duration 1": 41.09347442680776
+    },
+    {
+      "program": "24 Pull Requests",
+      "group": "Organic",
+      "n": 567,
+      "Q1": 1.0,
+      "median": 14.0,
+      "Q3": 45.0,
+      "P90": 86.40000000000003,
+      "max": 272,
+      "% duration 1": 25.925925925925924
+    }
+  ],
+  "projects": {
+    "repos_with_10plus_pairs": 59,
+    "pairs_in_those_repos": 910,
+    "min_repo_median_D": -23.0,
+    "max_repo_median_D": 63.5,
+    "q1_of_repo_medians": -1.75,
+    "q3_of_repo_medians": 7.75,
+    "repos_median_above_0": 32,
+    "repos_median_below_0": 20,
+    "repos_median_0": 7,
+    "icc1_D_by_repo": 0.03172997785314242,
+    "mean_D_pair_weighted": -0.061466942148760334,
+    "mean_D_repo_weighted": -1.9710308691018579
+  },
+  "forest": [
+    {
+      "label": "Confirmatory",
+      "n": 1936,
+      "r": 0.027539832516379054,
+      "low": -0.02814411798772468,
+      "high": 0.08256335130153285,
+      "kind": "confirmatory"
+    },
+    {
+      "label": "All pairs",
+      "n": 2001,
+      "r": 0.019624919736366254,
+      "low": -0.034745382034908415,
+      "high": 0.07315456200564811,
+      "kind": "sensitivity"
+    },
+    {
+      "label": "CI by project",
+      "n": 1936,
+      "r": 0.027539832516379054,
+      "low": -0.04154864129603864,
+      "high": 0.09729682877241318,
+      "kind": "sensitivity"
+    },
+    {
+      "label": "CI by person",
+      "n": 1936,
+      "r": 0.027539832516379054,
+      "low": -0.027817816844091525,
+      "high": 0.0838790982284663,
+      "kind": "sensitivity"
+    },
+    {
+      "label": "With mentorship",
+      "n": 884,
+      "r": 0.11530428999002328,
+      "low": 0.032894991040918906,
+      "high": 0.19701769732423385,
+      "kind": "exploratory"
+    },
+    {
+      "label": "No mentorship",
+      "n": 1052,
+      "r": -0.014624372577235829,
+      "low": -0.08709690043217073,
+      "high": 0.0599342029758797,
+      "kind": "exploratory"
+    },
+    {
+      "label": "GSoC",
+      "n": 726,
+      "r": 0.026185853830044178,
+      "low": -0.06287452209643037,
+      "high": 0.11641389727590135,
+      "kind": "exploratory"
+    },
+    {
+      "label": "LFX",
+      "n": 158,
+      "r": 0.47579418344519014,
+      "low": 0.309753737203135,
+      "high": 0.6290844204267022,
+      "kind": "exploratory"
+    },
+    {
+      "label": "Hacktoberfest",
+      "n": 485,
+      "r": 0.1664393293549304,
+      "low": 0.06030512714411228,
+      "high": 0.27194653415001424,
+      "kind": "exploratory"
+    },
+    {
+      "label": "24 Pull Requests",
+      "n": 567,
+      "r": -0.1800488563180102,
+      "low": -0.28184803513864076,
+      "high": -0.07763308359909084,
+      "kind": "exploratory"
+    },
+    {
+      "label": "Horizon 12 months",
+      "n": 1361,
+      "r": 0.10573111195042455,
+      "low": 0.027908806468162076,
+      "high": 0.1829970051245516,
+      "kind": "exploratory"
+    },
+    {
+      "label": "Horizon 24 months",
+      "n": 1168,
+      "r": 0.0689507544200685,
+      "low": -0.010401363849482858,
+      "high": 0.1480756952876824,
+      "kind": "exploratory"
+    },
+    {
+      "label": "Horizon 36 months",
+      "n": 967,
+      "r": 0.032854163143356443,
+      "low": -0.05139050306824289,
+      "high": 0.11805258776890241,
+      "kind": "exploratory"
+    }
+  ]
 }
